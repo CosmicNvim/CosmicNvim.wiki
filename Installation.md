@@ -6,6 +6,8 @@
 
 ## Installation
 
+_Install script coming soon..._
+
 Using [stow](https://www.gnu.org/software/stow/)
 
 ```
@@ -36,6 +38,3 @@ You will need to set up Packers compiled file via the steps below:
 2. Run `PackerUpdate` & `PackerCompile`
 3. Restart NVIM
 4. Install LSP servers, `:LspInstallInfo` or `:LspInstall tsserver`
-
-
-_Install script coming soon..._
