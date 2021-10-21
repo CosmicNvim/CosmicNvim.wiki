@@ -4,8 +4,6 @@
 * [Nerd Font](https://www.nerdfonts.com/) for your terminal
 * NodeJS for LSPs
 
-_Runs best on Neovim (>=0.6.0) but requires (>=0.5.1)_
-
 ## Installation
 
 Using [stow](https://www.gnu.org/software/stow/)
