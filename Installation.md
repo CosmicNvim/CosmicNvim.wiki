@@ -37,4 +37,6 @@ You will need to set up Packers compiled file via the steps below:
 1. Start NVIM
 2. Run `PackerUpdate` & `PackerCompile`
 3. Restart NVIM
-4. Install LSP servers, `:LspInstallInfo` or `:LspInstall tsserver`
+4. Install LSP servers, `:LspInstallInfo` (hit enter to install)
+
+Additional info on installing LSP servers [here](https://github.com/mattleong/CosmicNvim/wiki/Installing-LSP-servers).
