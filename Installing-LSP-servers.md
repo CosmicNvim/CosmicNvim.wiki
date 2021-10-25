@@ -6,10 +6,14 @@
 ### Installation
 Cosmic utilizes the plugin [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) in order to facilitate super easy installation of any language server that you want.
 
-- The essentials:
-  - `:LspInstall tsserver eslint efm`
+By default, CosmicNvim will auto install an initial default list of LSP servers. You may choose to uninstall certain ones and install others as you like.
+
+- Examples:
+  - `:LspInstall rust_analyser`
 - List of servers available
   - `:LspInstallInfo` - hit enter to install
+
+You can also install servers by enabling them in your config file, [here](https://github.com/mattleong/CosmicNvim/blob/main/lua/cosmic/config/config.lua)
 
 ### Notes
 While my main day to day is JS/TS development, I've found Cosmic to work also work particularly will with Go, PHP, Python, and Lua.
