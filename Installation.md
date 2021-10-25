@@ -32,11 +32,8 @@ Just clone it
 
 ## First run
 
-You will need to set up Packers compiled file via the steps below:
+During the first run, CosmicNvim will install packer (if not already installed), run `PackerSync` and `PackerCompile`.
 
-1. Start NVIM
-2. Run `PackerUpdate` & `PackerCompile`
-3. Restart NVIM
-4. Install LSP servers, `:LspInstallInfo` (hit enter to install)
+Additionally, it will also auto install an initial default list of LSP servers. You may choose to uninstall certain ones and install others as you like.
 
 Additional info on installing LSP servers [here](https://github.com/mattleong/CosmicNvim/wiki/Installing-LSP-servers).
