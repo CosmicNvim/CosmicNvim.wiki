@@ -1,6 +1,6 @@
 ### Prerequisites 
 - [Node.js](https://nodejs.org/en/) 
-- [prettierd](https://github.com/fsouza/prettierd) (for Prettier formatting, optional)
+- [prettierd](https://github.com/fsouza/prettierd) (for prettier formatting w/efm, optional)
 - [eslint_d](https://www.npmjs.com/package/eslint_d) (for eslint w/efm, optional)
 
 ### Installation
