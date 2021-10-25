@@ -13,7 +13,7 @@ By default, CosmicNvim will auto install an initial default list of LSP servers.
 - List of servers available
   - `:LspInstallInfo` - hit enter to install
 
-You can also install servers by enabling them in your config file, [here](https://github.com/mattleong/CosmicNvim/blob/main/lua/cosmic/config/config.lua)
+You can also install servers by enabling them in your config file [here](https://github.com/mattleong/CosmicNvim/blob/main/lua/cosmic/config/config.lua).
 
 ### Notes
 While my main day to day is JS/TS development, I've found Cosmic to work also work particularly will with Go, PHP, Python, and Lua.
