@@ -1,3 +1,5 @@
+If reinstalling CosmicNvim, don't forget to save your config files somewhere as they will be destroyed in the process below.
+
 Run the following: 
 
 ```bash
