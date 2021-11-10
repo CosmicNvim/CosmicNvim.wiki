@@ -1,7 +1,7 @@
 ### Prerequisites 
 - [Node.js](https://nodejs.org/en/) 
-- [prettierd](https://github.com/fsouza/prettierd) (for prettier formatting w/efm, optional)
-- [eslint_d](https://www.npmjs.com/package/eslint_d) (for eslint w/efm, optional)
+- [prettierd](https://github.com/fsouza/prettierd) (for prettier formatting w/null-ls, optional)
+- [eslint_d](https://www.npmjs.com/package/eslint_d) (for eslint w/null-ls, optional)
 
 ### Installation
 Cosmic utilizes the plugin [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) in order to facilitate super easy installation of any language server that you want.
