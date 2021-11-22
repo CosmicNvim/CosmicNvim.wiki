@@ -14,4 +14,5 @@
 [Gruvbox](https://github.com/ellisonleao/gruvbox.nvim)
 <img width="2532" alt="gruvbox" src="https://user-images.githubusercontent.com/3721204/141653060-fe713c8d-1360-448f-bbd2-9f359ce093ef.png">
 
-
+[Nightfox](https://github.com/EdenEast/nightfox.nvim)
+<img width="2532" alt="Screen Shot 2021-11-21 at 6 16 31 PM" src="https://user-images.githubusercontent.com/3721204/142792969-ecddf356-3059-46ee-a8ae-f9e09e3fec3d.png">
