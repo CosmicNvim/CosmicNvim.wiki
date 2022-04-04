@@ -1,6 +1,6 @@
 ## Prerequisites 
 
-* Neovim (+0.6.0)
+* Neovim (+0.7.0)
 * [Nerd Font](https://www.nerdfonts.com/) for your terminal
 * NodeJS for LSPs
 
