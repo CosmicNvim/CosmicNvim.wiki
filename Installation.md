@@ -31,9 +31,6 @@ Just clone it
 ```
 
 ## First run
-
-During the first run, CosmicNvim will install packer (if not already installed), run `PackerSync` and `PackerCompile`.
-
-Additionally, it will also auto install an initial default list of LSP servers. You may choose to uninstall certain ones and install others as you like.
+CosmicNvim auto install an initial default list of LSP servers. You may choose to uninstall certain ones and install others as you like.
 
 Additional info on installing LSP servers [here](https://github.com/mattleong/CosmicNvim/wiki/Installing-LSP-servers).
