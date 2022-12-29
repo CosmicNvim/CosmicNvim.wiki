@@ -4,7 +4,9 @@
 - [eslint_d](https://www.npmjs.com/package/eslint_d) (for eslint w/null_ls, optional)
 
 Install via
+
 `MasonInstall eslint_d`
+
 `MasonInstall pretterd`
 
 ### Installation
