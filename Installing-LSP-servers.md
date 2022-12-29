@@ -5,9 +5,9 @@
 
 Install via
 
-`MasonInstall eslint_d`
+`:MasonInstall eslint_d`
 
-`MasonInstall pretterd`
+`:MasonInstall prettierd`
 
 ### Installation
 Cosmic utilizes the plugin [mason-lspconfig](https://github.com/williamboman/mason-lspconfig.nvim) in order to facilitate super easy installation of any language server that you want.
