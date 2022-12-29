@@ -3,18 +3,22 @@
 - [prettierd](https://github.com/fsouza/prettierd) (for prettier formatting w/null_ls, optional)
 - [eslint_d](https://www.npmjs.com/package/eslint_d) (for eslint w/null_ls, optional)
 
+Install via
+`MasonInstall eslint_d`
+`MasonInstall pretterd`
+
 ### Installation
-Cosmic utilizes the plugin [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) in order to facilitate super easy installation of any language server that you want.
+Cosmic utilizes the plugin [mason-lspconfig](https://github.com/williamboman/mason-lspconfig.nvim) in order to facilitate super easy installation of any language server that you want.
 
 By default, CosmicNvim will auto install an initial default list of LSP servers. You may choose to uninstall certain ones and install others as you like.
 
 #### Examples:
 - Install server
-  - `:LspInstall rust_analyzer`
+  - `:MasonInstall rust_analyzer`
 - Uninstall server
-  - `:LspUninstall rust_analyzer`
+  - `:MasonUninstall rust_analyzer`
 - List of servers available
-  - `:LspInstallInfo` - hit enter to install
+  - `:Mason` 
 
 You can also install servers by enabling them in your config file [here](https://github.com/mattleong/CosmicNvim/blob/main/lua/cosmic/config/examples/config.lua).
 
