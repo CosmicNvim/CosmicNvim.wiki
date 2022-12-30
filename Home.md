@@ -1,4 +1,4 @@
-<h1 align="center">💫 CosmicNvim wiki!</h1>
+<h1 align="center">💫 CosmicNvim Wiki!</h1>
 
 * [Cosmic Commands](https://github.com/mattleong/CosmicNvim/wiki/Cosmic-Commands)
 * [Installation](https://github.com/mattleong/CosmicNvim/wiki/Installation)
